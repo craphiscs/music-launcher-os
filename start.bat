@@ -1,0 +1,6 @@
+@echo off
+echo Iniciando Launch Tunnel OS...
+cd /d "%~dp0"
+echo Abriendo navegador en http://localhost:3000...
+start http://localhost:3000
+npm run dev
